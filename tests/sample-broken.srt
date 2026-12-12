@@ -1,0 +1,22 @@
+1
+00:00:01,000 --> 00:00:03,000
+Welcome back to the channel.
+
+2
+00:00:02,500 --> 00:00:04,000
+Today we fix subtitles that overlap each other on screen.
+
+4
+00:00:04.020 --> 00:00:04,300
+This one is far too quick to read for anybody watching the video at normal speed.
+
+5
+00:00:09,000 --> 00:00:08,000
+Backwards.
+
+6
+00:00:06,000 --> 00:00:07,500
+
+7
+00:00:12,000 --> 00:00:15,000
+<i>Thanks for watching.</i>

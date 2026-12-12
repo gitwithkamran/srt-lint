@@ -1,0 +1,13 @@
+{
+  "name": "srt-lint",
+  "version": "0.1.0",
+  "description": "Check and repair .srt subtitle files: overlaps, order, reading speed, line length. No dependencies.",
+  "license": "MIT",
+  "bin": { "srt-lint": "bin/srt-lint.js" },
+  "main": "lib/srt.js",
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["srt", "subtitles", "captions", "lint", "youtube", "cli"],
+  "repository": { "type": "git", "url": "git+https://github.com/gitwithkamran/srt-lint.git" }
+}

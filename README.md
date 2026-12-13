@@ -70,6 +70,12 @@ const repaired = stringify(fix(cues));
 
 `npm test` runs 15 tests with Node's built-in runner: parsing (BOM, CRLF, numeric text lines, broken blocks), every rule, the repair guarantees (no word changed, no start time moved, clean files unchanged) and the command line. It was also run on two real 100+ cue subtitle files. Not tested: files in encodings other than UTF-8, and other subtitle formats (`.vtt`, `.ass`), which are not supported.
 
+## Video
+
+A 5-minute walkthrough on the Explained by Kamran channel (goes public on 14 December 2026): what an `.srt` file is, real runs of the tool on a broken sample and on a real subtitle file, and what `--fix` cannot do.
+
+https://www.youtube.com/watch?v=RAxuHjovTDA
+
 ## License
 
 MIT
